@@ -39,6 +39,8 @@ En local: `~/Desktop/ORGANICA/tresor-web/docs/`.
 - `src/lib/pricelist/PriceListPdf.tsx` + `src/app/lista-precios/[file]/route.ts`: PDF de lista de precios.
 - `src/app/master-plan/[file]/route.ts` + `src/lib/masterplan/pins.ts`: pinta el estatus de cada local sobre la base con `pdf-lib`. Usa el estatus público, no "Cotizable". Las coordenadas están en `pins.ts`: si cambia el plano base, hay que volver a sacarlas.
 - `src/lib/cotizador-data.ts`: tipos, cálculo de la cotización e IVA (12.8 % = 16 % sobre el 80 % de construcción).
+  **El CRM (TresorMx/tresor-crm) tiene copia exacta** de este archivo y de `toProyecto`: si cambias el cálculo, cópialo
+  allá y corre `pnpm test:cotizador` en el CRM.
   Con financiamiento directo la cotización lleva una sola fila "Financiamiento Directo"; la tabla de amortización
   se descarga en un PDF aparte (`cotizador/FinanciamientoPdf.tsx`, botón "Tabla de financiamiento", sin datos
   bancarios) con el interés + IVA 16 %.

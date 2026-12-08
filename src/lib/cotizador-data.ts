@@ -2,6 +2,8 @@
    Cotizador Quattro Plaza Center — tipos + motor de cálculo.
    Datos: Sanity (lib/inventory.ts), editables en /inventario. Precios + IVA.
    IVA aplicable 12.8% (16% sobre 80% de construcción; terreno exento).
+   ⚠️ El CRM (TresorMx/tresor-crm) tiene una COPIA EXACTA de este archivo en src/lib/quattro/cotizador.ts:
+   si lo cambias, cópialo allá y corre `pnpm test:cotizador` en el CRM.
    ──────────────────────────────────────────────────────────── */
 
 export const IVA_RATE = 0.128;

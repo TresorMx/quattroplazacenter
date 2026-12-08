@@ -22,7 +22,8 @@ export async function logout() {
 
 // ── Fórmulas de pago (hoja aparte de la lista de precios en PDF) ──────────
 // Se guardan en `plaza.priceListFormulas` / `priceListFormulasNote`. El PDF
-// las lee en vivo; el cotizador NO las usa (sigue con quoterSchemes).
+// las lee en vivo, y el cotizador también: si una plaza tiene fórmulas activas, ésas son sus planes
+// (si no, usa quoterSchemes). Ver toProyecto en src/lib/inventory.ts.
 
 export interface FormulaRowInput {
   enganche: number;
